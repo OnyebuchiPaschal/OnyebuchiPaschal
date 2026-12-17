@@ -10,50 +10,127 @@ Currently, I'm sharpening my frontend skills while expanding into app developmen
 
 ## What I Work With
 
-| Area | Technologies |
-| --- | --- |
-| **Frontend** | HTML · CSS · JavaScript · Responsive Design · UI Implementation |
-| **App Development** | Flutter · Dart |
-| **Backend** | Node.js · APIs · Databases · Java |
-| **Tools** | Git · GitHub · Figma · MySQL · Netlify |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Frontend
+
+HTML · CSS · JavaScript
+
+Responsive design  
+UI implementation
+
+</td>
+<td width="50%" valign="top">
+
+### App Development
+
+Flutter · Dart
+
+Mobile application development  
+Cross-platform interfaces
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Backend
+
+Node.js · APIs · Databases
+
+Java  
+Currently expanding into backend development
+
+</td>
+<td width="50%" valign="top">
+
+### Tools
+
+Git · GitHub · Figma
+
+MySQL · Netlify  
+VS Code · IntelliJ IDEA · Android Studio
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## What I Do
 
-| Service | Focus |
-| --- | --- |
-| **Website Development** | Business websites, landing pages and responsive web experiences |
-| **Frontend Development** | Turning designs and ideas into functional, responsive interfaces |
-| **Creative Digital Work** | Graphic design, digital branding and web experiences |
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### Websites
+
+Business websites  
+Landing pages  
+Responsive web experiences
+
+</td>
+<td width="33%" valign="top">
+
+### Frontend
+
+Interactive interfaces  
+Design implementation  
+Frontend functionality
+
+</td>
+<td width="33%" valign="top">
+
+### Design & Branding
+
+Graphic design  
+Digital branding  
+Creative web experiences
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## Selected Work
 
+### Buchi Studio
+
+**My web and creative studio**
+
+Website development, graphic design and digital branding — built as the online home for my creative and web services.
+
+[Visit Buchi Studio](https://buchistudio.netlify.app)
+
+---
+
 ### LuxeStay
+
 A polished luxury hotel website with responsive layouts, booking interactions and a focus on the overall guest experience.
 
 **HTML · CSS · JavaScript**  
 [Live site](https://luxestay-hotel-ng.netlify.app) · [Source](https://github.com/OnyebuchiPaschal/luxestay)
 
+---
+
 ### Savanna Bites
+
 A responsive Nigerian restaurant website built to give a local business a strong, modern online presence.
 
 **HTML · CSS · JavaScript**  
 [Live site](https://savannabites.netlify.app) · [Source](https://github.com/OnyebuchiPaschal/savanna-bites)
 
+---
+
 ### Weather for Two
+
 A practical weather project focused on a simple interface and frontend functionality.
 
 **HTML · CSS · JavaScript**  
 [Live site](https://weather-for-two.netlify.app)
-
-### Buchi Studio
-My web and creative studio, combining website development, graphic design and digital branding.
-
-**Web Development · Graphic Design**  
-[Visit Buchi Studio](https://buchistudio.netlify.app)
 
 ---
 
